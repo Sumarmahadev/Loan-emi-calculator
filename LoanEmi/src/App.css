@@ -1,0 +1,276 @@
+/* ===== basic reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f7;
+  color: #333;
+}
+
+/* ===== header (top white bar) ===== */
+.header {
+  background-color: white;
+  padding: 18px 5%;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-label {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* ===== main heading ===== */
+.hero {
+  text-align: center;
+  padding: 30px 10px 15px;   /* less space on top */
+}
+
+.hero h1 {
+  font-size: 42px;
+  color: #142d52;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* ===== logo ===== */
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-icon svg {
+  display: block;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.logo-text .brand-top {
+  color: #1e5aa8;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo-text .brand-bottom {
+  color: #142d52;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.logo-text span {
+  color: #2e7d32;
+  font-size: 11px;
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+/* ===== calculator section (form + result side by side) ===== */
+.calculator-container {
+  max-width: 1100px;
+  margin: 10px auto;          /* less space above and below */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;                  /* less space between the two boxes */
+  padding: 20px;
+}
+
+/* ===== loan form ===== */
+.loan-form {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.loan-form h2 {
+  color: #142d52;
+  margin-bottom: 20px;
+}
+
+.loan-form label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.loan-form input,
+.loan-form select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* loan term box and years/months dropdown in one row */
+.tenure-input {
+  display: flex;
+  gap: 10px;
+}
+
+.tenure-input input {
+  flex: 1;
+}
+
+.tenure-input select {
+  width: 110px;
+}
+
+/* buttons */
+.loan-form button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.loan-form button:hover {
+  background-color: #1d4ed8;
+}
+
+/* reset button is grey */
+.loan-form button[type="button"] {
+  background-color: #6b7280;
+}
+
+.loan-form button[type="button"]:hover {
+  background-color: #4b5563;
+}
+
+/* error message */
+.error {
+  color: red;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* ===== result card ===== */
+.results-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.results-card h2 {
+  color: #142d52;
+  margin-bottom: 20px;
+}
+
+.result-item {
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.result-item span {
+  font-size: 14px;
+  color: #666;
+}
+
+.result-item h1 {
+  color: #0d9488;
+  margin-top: 8px;
+  font-size: 28px;
+}
+
+.result-item h3 {
+  color: #2563eb;
+  margin-top: 8px;
+  font-size: 21px;
+}
+
+/* ===== footer ===== */
+.footer {
+  background-color: #142d52;
+  color: white;
+  padding: 25px 5%;
+  margin-top: 20px;          /* less space above footer */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* makes the footer logo text white */
+.footer .logo-text .brand-top,
+.footer .logo-text .brand-bottom,
+.footer .logo-text span {
+  color: white;
+}
+
+.footer p {
+  font-size: 14px;
+}
+
+.footer span {
+  font-size: 12px;
+}
+
+/* ===== mobile (phone screens) ===== */
+@media (max-width: 700px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .hero {
+    padding-top: 20px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .calculator-container {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+
+  .loan-form,
+  .results-card {
+    padding: 20px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
